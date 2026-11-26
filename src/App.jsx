@@ -105,8 +105,8 @@ const projects = [
       "Projecto académico orientado para a modernização da gestão e do acesso aos serviços de uma biblioteca escolar, integrando tecnologias web e recursos inteligentes.",
     stack: ["React", "Python", "Django", "PostgreSQL"],
     status: "Projecto académico",
-    link: "",
-    github: "",
+    link: "https://bibliotecaipil2026.vercel.app/",
+    github: "https://github.com/celsocundiati/bbltcipil",
     number: "01",
   },
   {
@@ -116,8 +116,8 @@ const projects = [
       "Plataforma para apoiar processos administrativos e pedagógicos de uma instituição de ensino, com funcionalidades organizadas por perfis e responsabilidades.",
     stack: ["React", "TypeScript", "Django REST", "PostgreSQL"],
     status: "Em desenvolvimento",
-    link: "",
-    github: "",
+    link: "https://sistema-gestao-escolar-beta.vercel.app/",
+    github: "https://github.com/celsocundiati/sistema-gestao-escolar",
     number: "02",
   },
   {
@@ -128,7 +128,7 @@ const projects = [
     stack: ["React", "TypeScript", "Python"],
     status: "Em desenvolvimento",
     link: "",
-    github: "",
+    github: "https://github.com/celsocundiati/Encomendavas-Ja",
     number: "03",
   },
 ];
