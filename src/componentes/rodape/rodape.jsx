@@ -90,7 +90,7 @@ function ContatoERodape() {
         <p className="text-sm">©2025 Celso Cundiati</p>
 
         <div className="flex gap-6 text-sm">
-          <span>Fullstack Developer</span>
+          {/* <span>Fullstack Developer</span> */}
           <span>Web Developer</span>
           <span>UI Designer</span>
         </div>

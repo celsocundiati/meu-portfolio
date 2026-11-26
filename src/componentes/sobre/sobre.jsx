@@ -17,7 +17,7 @@ function Sobre() {
         id: "box2",
         icon: PaintBrushIcon,
         titulo: "UI / UX",
-        desc: "DESIGNING",
+        desc: "DESIGNING/Figma",
     },
     {
         id: "box3",
@@ -67,7 +67,7 @@ function Sobre() {
         {/*Minha Descrição */}
         <p className="text-gray-300 leading-relaxed text-left md:text-justify mb-6">
           Olá, meu nome é <span className="text-white font-semibold">Celso Cundiati</span>,
-          Sou Desenvolvedor Web Full Stack, UI Designer e Desenvolvedor Mobile. 
+          Sou Programador Web Full Stack e Gestor de Marketing.
           Aprimorei minhas habilidades em Desenvolvimento Web e ganhei uma compreensão 
           básica dos princípios avançados de design de interface do usuário.
         </p>
@@ -82,6 +82,15 @@ function Sobre() {
           <p className="text-lg  md:text-xl font-medium text-left md:text-justify leading-relaxed">
             Anos de experiência. Especializado no Desenvolvimento de Softwares, 
             garantindo uma experiência na web perfeita para os usuários finais.
+          </p>
+        </div>
+
+        {/*Minha Experiência */}
+        <div className="flex flex-col md:flex-row items-start md:items-center gap-4 mb-10">
+          <h3 className="text-6xl md:text-7xl font-bold text-[#7562E0]">2+</h3>
+          <p className="text-lg  md:text-xl font-medium text-left md:text-justify leading-relaxed">
+            Anos de experiência. Especializado na Gestão de Marketing, 
+            garantindo crescimento e expansão de marcas, empresas e empreendedores.
           </p>
         </div>
 

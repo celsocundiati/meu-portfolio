@@ -6,15 +6,15 @@ export default function Inicio() {
     <div id="inicio" className="min-h-screen pt-24 block  items-center gap-8 justify-between py-8 px-8 sm:flex">
 
         <div className="flex flex-col gap-2 py-4">
-            <h3 className="text-white text-3xl font-semibold">Olá, Eu sou <span className="text-[#7562E0] block text-5xl">CELSO CUNDIATI</span></h3>
+            <h3 className="text-white text-3xl font-semibold">Olá, eu sou <span className="text-[#7562E0] block text-5xl">Celso Cundiati</span>!</h3>
 
             <h3 className="text-lg sm:text-2xl md:text-xl text-[#A699FF]">
                 <ReactTyped
                     strings={[
-                        "Desenvolvedor Web Full Stack",
-                        "Programador apaixonado por tecnologia",
+                        "Programador Web",
+                        "Programador apaixonado por tecnologia e marketing",
                         "Construo soluções web completas",
-                        "Criador de soluções digitais modernas",
+                        "Criador de soluções digitais e estratégias modernas",
                     ]}
                     typeSpeed={50}
                     backSpeed={25}
@@ -24,7 +24,7 @@ export default function Inicio() {
 
             <p className="text-white text-lg text-left md:text-justify max-w-lg leading-relaxed">
                 Desenvolvedor Web (Fullstack) focado em criar soluções web intuitivas. 
-                Também atuo em área de Marketing, propriamente em Gestão de Tráfego Pago para gerar
+                Também atuo na área de Marketing, propriamente em Gestão de Marketing e Criação de Estratégias de Marketing para gerar
                  insights que impulsionam resultados.
             </p>
 
